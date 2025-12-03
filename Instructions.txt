@@ -1,0 +1,21 @@
+1. Save files above into a folder structure:
+project_root/
+  config.py
+  data_loader.py
+  harmonisation.py
+  alignment.py
+  model.py
+  utils.py
+  train.py
+  run_demo.py
+  requirements.txt
+
+2. Create environment and install:
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+3. Run the demo:
+python run_demo.py
+
+4. Figures and model saved to /mnt/data/soil_fusion_demo/out/ (or config. OUT_ROOT).

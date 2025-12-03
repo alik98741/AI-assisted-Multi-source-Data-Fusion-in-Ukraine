@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+rasterio
+torch
+torchvision
+scikit-learn
+geopandas
+pandas
